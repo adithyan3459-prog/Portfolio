@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Adithyan A — Data Analyst</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Particle Canvas Background -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>AA<span class="logo-bracket">/&gt;</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span class="dot-pulse"></span> Available for opportunities</p>
+      <h1 class="hero-name">
+        <span class="line-reveal">Adithyan</span>
+        <span class="line-reveal delay-1">A.</span>
+      </h1>
+      <h2 class="hero-role">
+        <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+      </h2>
+      <p class="hero-tagline line-reveal delay-2">
+        Turning raw data into decisions that matter — through clean analysis, sharp dashboards, and a drive to find the story behind every dataset.
+      </p>
+      <div class="hero-cta line-reveal delay-3">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-social line-reveal delay-4">
+        <a href="https://linkedin.com/in/adithyan-aneesh" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/adithyan3459-prog" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="mailto:adithyan3459@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orb-container">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="data-ring ring-1"></div>
+        <div class="data-ring ring-2"></div>
+        <div class="data-ring ring-3"></div>
+        <div class="center-icon">
+          <i class="fas fa-chart-line"></i>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-label">01 — About</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text" data-aos>
+          <p>
+            I'm a <strong>Data Analyst</strong> based in Kollam, Kerala, currently pursuing my BCA at Don Bosco College, Kottiyam — and simultaneously working as a Data Analytics Intern at <strong>AgenticX Knowledge Solutions LLP</strong>.
+          </p>
+          <p>
+            My toolkit spans Excel, SQL, Alteryx, Python, and Power BI. I specialize in cleaning messy data, uncovering trends, and building dashboards that help teams make faster, smarter decisions.
+          </p>
+          <p>
+            Beyond the numbers, I bring strong communication, a collaborative spirit, and an obsession with getting the details right — habits sharpened through both professional analytics work and years of high-pressure customer service.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num" data-count="8.06">0</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-count="2">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-count="2">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card-wrap" data-aos data-aos-delay="200">
+          <div class="about-info-card">
+            <div class="info-row"><i class="fas fa-map-marker-alt"></i><span>Kollam, Kerala, India</span></div>
+            <div class="info-row"><i class="fas fa-graduation-cap"></i><span>BCA — Don Bosco College, 2023–2026</span></div>
+            <div class="info-row"><i class="fas fa-briefcase"></i><span>Data Analytics Intern @ AgenticX</span></div>
+            <div class="info-row"><i class="fas fa-language"></i><span>English & Malayalam</span></div>
+            <div class="info-row"><i class="fas fa-phone"></i><span>+91 9778509708</span></div>
+            <a href="mailto:adithyan3459@gmail.com" class="btn btn-primary" style="margin-top:1.5rem;display:inline-block;">
+              <i class="fas fa-download" style="margin-right:.5rem;"></i>Say Hello
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-label">02 — Skills</span>
+        <h2 class="section-title">Technical Arsenal</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-category" data-aos>
+          <div class="skill-cat-icon"><i class="fas fa-database"></i></div>
+          <h3>Data Analytics</h3>
+          <ul>
+            <li>Data Cleaning & Validation</li>
+            <li>Exploratory Data Analysis</li>
+            <li>KPI Analysis</li>
+            <li>Dashboard Reporting</li>
+            <li>Business Reporting</li>
+          </ul>
+        </div>
+        <div class="skill-category" data-aos data-aos-delay="100">
+          <div class="skill-cat-icon"><i class="fas fa-tools"></i></div>
+          <h3>Tools & Platforms</h3>
+          <ul>
+            <li>Microsoft Excel</li>
+            <li>SQL</li>
+            <li>Alteryx</li>
+            <li>Microsoft Power BI</li>
+          </ul>
+        </div>
+        <div class="skill-category" data-aos data-aos-delay="200">
+          <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+          <h3>Programming</h3>
+          <ul>
+            <li>Python (Basic)</li>
+            <li>Flask</li>
+            <li>PostgreSQL</li>
+            <li>HTML / CSS / JS</li>
+          </ul>
+        </div>
+        <div class="skill-category" data-aos data-aos-delay="300">
+          <div class="skill-cat-icon"><i class="fas fa-users"></i></div>
+          <h3>Soft Skills</h3>
+          <ul>
+            <li>Communication</li>
+            <li>Teamwork</li>
+            <li>Problem Solving</li>
+            <li>Time Management</li>
+            <li>Attention to Detail</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="skill-bars" data-aos>
+        <h3 class="bars-title">Proficiency</h3>
+        <div class="bar-item">
+          <div class="bar-label"><span>Microsoft Excel</span><span class="bar-pct">90%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="90"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>SQL</span><span class="bar-pct">80%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="80"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>Alteryx</span><span class="bar-pct">78%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="78"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>Power BI</span><span class="bar-pct">75%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="75"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>Python</span><span class="bar-pct">60%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="60"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section experience">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-label">03 — Experience</span>
+        <h2 class="section-title">Where I've Worked</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <div>
+                <h3>Data Analytics Intern</h3>
+                <span class="tl-company">AgenticX Knowledge Solutions LLP</span>
+              </div>
+              <span class="tl-date">Feb 2026 – Present</span>
+            </div>
+            <ul class="tl-list">
+              <li>Performed data cleaning, transformation, and completeness validation to improve data quality and reporting accuracy.</li>
+              <li>Analyzed business datasets using Excel, SQL, and Alteryx to identify trends and support data-driven decision-making.</li>
+              <li>Applied analytical techniques to generate insights and improve reporting efficiency.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>Excel</span><span>SQL</span><span>Alteryx</span><span>Power BI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <div>
+                <h3>Team Member</h3>
+                <span class="tl-company">KFC</span>
+              </div>
+              <span class="tl-date">~1 Year</span>
+            </div>
+            <ul class="tl-list">
+              <li>Managed POS transactions, billing, and cash handling with high accuracy.</li>
+              <li>Delivered customer service in a fast-paced environment while maintaining operational efficiency.</li>
+              <li>Collaborated with team members to ensure smooth daily operations and customer satisfaction.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>Customer Service</span><span>POS Systems</span><span>Teamwork</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <div>
+                <h3>Bachelor of Computer Applications</h3>
+                <span class="tl-company">Don Bosco College, Kottiyam</span>
+              </div>
+              <span class="tl-date">2023 – 2026</span>
+            </div>
+            <ul class="tl-list">
+              <li>Maintaining a strong CGPA of 8.06.</li>
+              <li>Focused on data analytics, programming, and business information systems.</li>
+            </ul>
+            <div class="tl-tags">
+              <span>CGPA: 8.06</span><span>BCA</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-label">04 — Projects</span>
+        <h2 class="section-title">What I've Built</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card" data-aos>
+          <div class="project-icon"><i class="fas fa-chart-bar"></i></div>
+          <div class="project-number">01</div>
+          <h3>Sales & Profit Insight Dashboard</h3>
+          <p>Analyzed transactional and customer datasets to uncover revenue trends and profitability patterns. Built interactive dashboards to visualize KPIs and drive strategic decision-making.</p>
+          <div class="project-tags">
+            <span>Excel</span><span>Power BI</span><span>KPI Analysis</span><span>Data Viz</span>
+          </div>
+          <ul class="project-highlights">
+            <li>Revenue, Profit & Margin KPI reports</li>
+            <li>Category-wise performance metrics</li>
+            <li>Trend analysis for top products</li>
+          </ul>
+          <div class="project-footer">
+            <a href="https://github.com/adithyan3459-prog" target="_blank" class="project-link">
+              <i class="fab fa-github"></i> View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card featured" data-aos data-aos-delay="150">
+          <div class="project-badge">Featured</div>
+          <div class="project-icon"><i class="fas fa-users-cog"></i></div>
+          <div class="project-number">02</div>
+          <h3>Workforce Management System</h3>
+          <p>Designed and developed a full-stack workforce management platform for employee coordination and task tracking — from registration to real-time productivity reporting.</p>
+          <div class="project-tags">
+            <span>Python</span><span>Flask</span><span>PostgreSQL</span><span>HTML/CSS/JS</span>
+          </div>
+          <ul class="project-highlights">
+            <li>Employee registration & team creation</li>
+            <li>Task assignment & progress tracking</li>
+            <li>Centralized productivity reporting</li>
+          </ul>
+          <div class="project-footer">
+            <a href="https://github.com/adithyan3459-prog" target="_blank" class="project-link">
+              <i class="fab fa-github"></i> View on GitHub
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section certifications">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-label">05 — Certifications</span>
+        <h2 class="section-title">Credentials</h2>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card" data-aos>
+          <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+          <h3>Data Analytics Training</h3>
+          <p>AgenticX Knowledge Solutions LLP</p>
+        </div>
+        <div class="cert-card" data-aos data-aos-delay="150">
+          <div class="cert-icon"><i class="fas fa-award"></i></div>
+          <h3>Alteryx Essentials Certificate</h3>
+          <p>Alteryx Academy — 2026</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-label">06 — Contact</span>
+        <h2 class="section-title">Let's Talk</h2>
+        <p class="section-sub">Whether you have a data challenge, a project idea, or just want to connect — my inbox is always open.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:adithyan3459@gmail.com">adithyan3459@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+919778509708">+91 9778509708</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/adithyan-aneesh" target="_blank">adithyan-aneesh</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/adithyan3459-prog" target="_blank">adithyan3459-prog</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" data-aos data-aos-delay="200" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required autocomplete="off"/>
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required autocomplete="off"/>
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Send Message <i class="fas fa-paper-plane" style="margin-left:.5rem;"></i>
+          </button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo"><span class="logo-bracket">&lt;</span>AA<span class="logo-bracket">/&gt;</span></span>
+        <p class="footer-copy">© 2025 Adithyan A. Crafted with precision.</p>
+        <div class="footer-social">
+          <a href="https://linkedin.com/in/adithyan-aneesh" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/adithyan3459-prog" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="mailto:adithyan3459@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
